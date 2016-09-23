@@ -42,10 +42,10 @@ Why are we here?
 
 Think of preparation effort as distributed across multiple levels:
 
-Level 1a: Basic building blocks
-Level 1b: A booster shot of higher-order functions
-Level 2: Problem-solving practice with the building blocks
-Level 3: Live performance of problem solving
+* Level 1a: Basic building blocks
+* Level 1b: A booster shot of higher-order functions
+* Level 2: Problem-solving practice with the building blocks
+* Level 3: Live performance of problem solving
 
 I'm assuming that you guys in particular don't need much of Level 1. If that assumption is off based on your early performance then we will address that. But really, in my mind, you are here to cram on problem-solving, levels 2 and 3.
 
