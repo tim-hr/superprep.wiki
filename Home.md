@@ -1,1 +1,1 @@
-Welcome to the superprep wiki!
+Welcome to the Superprep Wiki!
