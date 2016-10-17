@@ -8,6 +8,8 @@ This need for precision applies to:
 
 * our diction
 * our phrasing
+* our grammar
+* error-free writing and code samples
 * the visual structure of our writing
 * the logical structure of our writing
 
