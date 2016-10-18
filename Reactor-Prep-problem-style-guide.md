@@ -322,7 +322,21 @@ It looks a lot better to use it.
 
 *Note that Repl.it Classroom's description editor has a quirk where if the code block is at the very end of the article there's no way to add more text beyond it.  Add some vertical padding to compensate, so you can add text later if you need to.*
 
+## Code snippets should follow the coding style guide.
 
+See [style guide link](https://learn.makerpass.com/groups/newprep/courses/reactorcore/theprepprogram?id=codingstyleguide).
+
+Bad:
+
+```
+var output = convertDoubleSpaceToSingle("string  with  double  spaces"); // uses double quotes inconsistently (in other examples, it's single quotes) -- style guide prefers single quotes
+```
+
+Good:
+
+```
+var output = convertDoubleSpaceToSingle('string  with  double  spaces'); // single quotes
+```
 
 
 
