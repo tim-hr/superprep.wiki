@@ -51,6 +51,24 @@ Bad:
 Given an object and a key, "getElementsGreaterThan10AtProperty" should find the an array containing all the elements of the array located at the key that are greater than ten.
 ```
 
+## Be vigilant about CONSISTENCY.
+
+Bad:
+
+```
+Write a function called "computeAverageOfNumbers".
+
+Given an array of numbers, 'computeAverageOfNumbers' returns their average.
+```
+
+Good:
+
+```
+Write a function called "computeAverageOfNumbers".
+
+Given an array of numbers, "computeAverageOfNumbers" returns their average.
+```
+
 ## Use proper punctuation.
 
 Bad:
