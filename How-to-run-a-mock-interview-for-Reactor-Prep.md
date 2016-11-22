@@ -78,7 +78,7 @@ Most learners, if they are going to do poorly on the interview, will pretty quic
 * They simply **proceed way too slowly**, they have no chance of finishing in time.
 * They code in silence, typing away.
 * They **mumble** to themselves incoherently and inaudibly.
-* They **jabber** nonstop while coding. Yes there are talking, but but not usefully.
+* They **jabber** nonstop while coding. Yes they are talking, but but not usefully.
 * They start writing an overly-complex implementation (e.g., using `reduce` when a for-loop is far simpler), and they can't execute on it, so they will run out of time.
 
 
