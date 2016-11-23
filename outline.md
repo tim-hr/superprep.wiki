@@ -1,1 +1,0 @@
-Deprecated landing page, based on previously distributed link. [Please click here](https://github.com/tim-hr/superprep/wiki)
