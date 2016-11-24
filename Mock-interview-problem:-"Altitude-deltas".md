@@ -32,7 +32,6 @@ This isn't a very hard problem (after you parse the description).
 This problem a lot harder to do with a `reduce`. 
 
 In part we're testing to see if our interviewee can be pragmatic and use a for-loop first.  If they start to go down that path and it gets really hairy, they can hopefully course-correct, especially given a small hint.
-*/
 
 ## Sample answer 
 
