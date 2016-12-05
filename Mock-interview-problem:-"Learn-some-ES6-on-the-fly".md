@@ -1,3 +1,5 @@
+# Mock interview problem: "Learn some ES6 on the fly"
+
 ## Setup
 
 * Make a Codestitch pad at [codestitch.io](https://codestitch.io).
@@ -31,6 +33,8 @@ E.g.,
 console.log(multiplyThreeNumbers(2, 4, 8) === 64); // --> true
 ```
 
+There's a slight possible cognitive dissonance on the learners' part: during main Prep, we talk about avoiding ES6 for the time being... but now we are asking them to use it. Just make sure to frame that as a "stretch", practicing learning new stuff on the fly.
+
 ## Problem extension #1: Reduce
 
 It's likely that they will initially produce code like this:
@@ -52,7 +56,7 @@ Sample:
 ```
 function multiplyThreeNumbers(x, y, z) {
   return [x, y, z].reduce(function(a, b) {
-  	return a * b;
+    return a * b;
   });
 }
 ```
@@ -62,7 +66,7 @@ Or, if they choose to supply an initial value:
 ```
 function multiplyThreeNumbers(x, y, z) {
   return [x, y, z].reduce(function(product, num) {
-  	return product * num;
+    return product * num;
   }, 1);
 }
 ```
