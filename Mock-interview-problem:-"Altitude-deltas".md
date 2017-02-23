@@ -22,6 +22,7 @@ For example, with the heights `[5, 3, 6, 7, 2]` and `start=2`, `end=4`, the retu
 sumAltitudeDeltas([5, 3, 6, 7, 2], 2, 4) --> 7
 sumAltitudeDeltas([5, 3, 6, 7, 2], 0, 1) --> 2
 sumAltitudeDeltas([5, 3, 6, 7, 2], 0, 4) --> 15
+sumAltitudeDeltas([4, 1, 4, 0, 20, 13], 1, 4) --> 50
 */
 ```
 
