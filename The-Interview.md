@@ -1,9 +1,9 @@
 ## How does the Hack Reactor interview work?
 
 * There are two facets of a successful Hack Reactor interview, and it is important to understand that both are necessary for matriculation to the immersive program.
-* One facet involves demonstrating a detailed understanding of the concept of higher-order functions.
+* One facet involves demonstrating a detailed understanding of javascript syntax.
 * The other facet involves implementing English-language problem statements with code.
-* Successful completion of the higher-order function facet of the interview will have demonstrated your mathematical thinking and grasp of an important computer science abstraction. In that sense it is a bit more "academic", but extradorinarily valuable during your time at Hack Reactor and beyond.
+* Successful execution of the syntax facet of the interview will have demonstrated your familiarity with Javascript as a programming language. In that sense it is a bit more "academic", but extraordinarily valuable during your time at Hack Reactor and beyond.
 * The word problems processing facet of the interview demonstrates your ability to function in a professional software engineering environment, albeit a compressed version.
 
 ## What do you need to succeed at these interviews?
