@@ -13,11 +13,12 @@
 /*
 You are given an array of integer altitudes along a hiking trail, as well as two indexes into that array. The two indexes represent the start and end of a segment in the array. 
 
-Return the sum of the changes for a walk within that segment (i.e., beginning at the start index and ending at the end index).
+Return the sum of the changes for a walk within that segment (i.e., beginning at the start index and ending at the end index). Each integer in the array represents another height on the trail, so "walking" will mean accumulating each change in height into a "sum of the changes".
 
 Note that *increases* in height count double. 
 
 For example, with the heights `[5, 3, 6, 7, 2]` and `start=2`, `end=4`, the return value should be 7.
+Also, with the heights `[1, 2, 3, 2]` and `start=0`, `end=3`, the return value should be 5.
 
 sumAltitudeDeltas([5, 3, 6, 7, 2], 2, 4) --> 7
 sumAltitudeDeltas([5, 3, 6, 7, 2], 0, 1) --> 2
