@@ -17,7 +17,7 @@ Return the sum of the changes for a walk within that segment (i.e., beginning at
 
 Note that *increases* in height count double. 
 
-For example, with the heights `[1, 2, 3, 2]` and `start=0`, `end=3`, the return value should be 5.
+For example, with the heights `[1, 2, 3, 1]` and `start=0`, `end=3`, the return value should be 6.
 Similarly, with the heights `[5, 3, 6, 7, 2]` and `start=2`, `end=4`, the return value should be 7.
 
 sumAltitudeDeltas([5, 3, 6, 7, 2], 2, 4) --> 7
